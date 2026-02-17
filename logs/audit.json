@@ -1,0 +1,254 @@
+[
+  {
+    "timestamp": "2026-02-13T19:40:30.837Z",
+    "id": "1771011630837-ngwir8eaq",
+    "type": "text_analysis",
+    "textLength": 200,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 2001
+  },
+  {
+    "timestamp": "2026-02-13T19:43:22.404Z",
+    "id": "1771011802404-17h70t195",
+    "type": "text_analysis",
+    "textLength": 200,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 11849
+  },
+  {
+    "timestamp": "2026-02-13T19:45:08.907Z",
+    "id": "1771011908907-iwn7fze5r",
+    "type": "text_analysis",
+    "textLength": 200,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 8970
+  },
+  {
+    "timestamp": "2026-02-13T19:47:40.575Z",
+    "id": "1771012060575-82v7yrzw8",
+    "type": "text_analysis",
+    "textLength": 200,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 7782
+  },
+  {
+    "timestamp": "2026-02-13T19:49:00.779Z",
+    "id": "1771012140779-bzccbf477",
+    "type": "text_analysis",
+    "textLength": 200,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 7482
+  },
+  {
+    "timestamp": "2026-02-13T19:55:55.089Z",
+    "id": "1771012555089-i1d21c5zb",
+    "type": "text_analysis",
+    "textLength": 130,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 13886
+  },
+  {
+    "timestamp": "2026-02-14T09:36:14.216Z",
+    "id": "1771061774217-qb6fz549f",
+    "type": "text_analysis",
+    "textLength": 284,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 40
+  },
+  {
+    "timestamp": "2026-02-14T09:41:06.745Z",
+    "id": "1771062066745-tazo0yzii",
+    "type": "text_analysis",
+    "textLength": 284,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 50
+  },
+  {
+    "timestamp": "2026-02-14T09:44:55.461Z",
+    "id": "1771062295461-4z1dfjrsm",
+    "type": "text_analysis",
+    "error": "Python service is not reachable. Please ensure it is running.",
+    "processingTime": 60009
+  },
+  {
+    "timestamp": "2026-02-14T09:47:53.918Z",
+    "id": "1771062473918-8t4zcy6xp",
+    "type": "text_analysis",
+    "error": "Python service is not reachable. Please ensure it is running.",
+    "processingTime": 60017
+  },
+  {
+    "timestamp": "2026-02-14T10:03:56.012Z",
+    "id": "1771063436012-suadkui7z",
+    "type": "text_analysis",
+    "textLength": 97,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 51
+  },
+  {
+    "timestamp": "2026-02-14T10:16:43.160Z",
+    "id": "1771064203160-p530r4lo9",
+    "type": "text_analysis",
+    "textLength": 124,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 1946
+  },
+  {
+    "timestamp": "2026-02-14T10:21:21.987Z",
+    "id": "1771064481987-l7e2wrfj4",
+    "type": "text_analysis",
+    "textLength": 124,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 1518
+  },
+  {
+    "timestamp": "2026-02-14T10:24:42.950Z",
+    "id": "1771064682950-rfgjkh6dd",
+    "type": "text_analysis",
+    "textLength": 124,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 1731
+  },
+  {
+    "timestamp": "2026-02-14T10:29:36.695Z",
+    "id": "1771064976695-8u9qgwuim",
+    "type": "text_analysis",
+    "textLength": 104,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 1599
+  },
+  {
+    "timestamp": "2026-02-14T10:33:50.805Z",
+    "id": "1771065230805-5sntme7mv",
+    "type": "text_analysis",
+    "error": "Python service is not reachable. Please ensure it is running.",
+    "processingTime": 60016
+  },
+  {
+    "timestamp": "2026-02-14T10:37:50.141Z",
+    "id": "1771065470141-thz0oit2f",
+    "type": "text_analysis",
+    "error": "Python service is not reachable. Please ensure it is running.",
+    "processingTime": 60022
+  },
+  {
+    "timestamp": "2026-02-14T10:43:41.886Z",
+    "id": "1771065821886-vwp8edtcf",
+    "type": "text_analysis",
+    "textLength": 914,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 694
+  }
+]

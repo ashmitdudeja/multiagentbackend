@@ -1,0 +1,12 @@
+# Environment files
+.env
+.env.*
+*.env
+
+# Docker Compose files
+docker-compose.yml
+docker-compose.yaml
+docker-compose.override.yml
+
+# Optional: local Docker overrides
+docker-compose.local.yml
