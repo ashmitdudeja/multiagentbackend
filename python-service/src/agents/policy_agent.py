@@ -1,5 +1,6 @@
 import os
 from src.agents.llm_factory import LLMProvider
+from src.agents.json_utils import extract_json
 from langchain_core.messages import HumanMessage, SystemMessage
 from typing import Dict, Any
 import json
@@ -65,7 +66,7 @@ Apply the compliance rules and return your evaluation."""
             ]
             
             response = self.llm.invoke(messages)
-            result = json.loads(response.content)
+            result = extract_json(response.content, "PolicyAgent")
             
             state["violations"] = result.get("violations", [])
             state["confidence"] = result.get("confidence", 0.9)

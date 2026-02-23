@@ -1,5 +1,6 @@
 import os
 from src.agents.llm_factory import LLMProvider
+from src.agents.json_utils import extract_json
 from langchain_core.messages import HumanMessage, SystemMessage
 from typing import Dict, Any
 import json
@@ -54,7 +55,7 @@ Generate final status and explanation."""
             ]
             
             response = self.llm.invoke(messages)
-            result = json.loads(response.content)
+            result = extract_json(response.content, "DecisionAgent")
             
             state["status"] = result.get("status", "NON_COMPLIANT" if violations else "COMPLIANT")
             state["explanation"] = result.get("explanation", "")

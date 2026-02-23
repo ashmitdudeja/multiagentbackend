@@ -131,12 +131,10 @@ class LLMProvider:
         if not api_key:
             raise ValueError("GOOGLE_API_KEY required")
         
-        # FIXED: Proper indentation
         return ChatGoogleGenerativeAI(
             model=model,
             temperature=temperature,
-            google_api_key=api_key,
-            convert_system_message_to_human=True
+            google_api_key=api_key
         )
     
     @staticmethod

@@ -1,6 +1,7 @@
 import os
 import re
 from src.agents.llm_factory import LLMProvider
+from src.agents.json_utils import extract_json
 from langchain_core.messages import HumanMessage, SystemMessage
 from typing import Dict, Any
 import json
@@ -61,7 +62,7 @@ Be thorough and accurate. Even partial or obfuscated emails/phones should be det
             ]
             
             response = self.llm.invoke(messages)
-            result = json.loads(response.content)
+            result = extract_json(response.content, "TextAgent")
             
             state["email_detected"] = result.get("email_detected", False)
             state["phone_detected"] = result.get("phone_detected", False)
@@ -140,7 +141,7 @@ Be precise and thorough."""
         ]
         
         response = self.llm.invoke(messages)
-        result = json.loads(response.content)
+        result = extract_json(response.content, "TextAgent-custom")
         
         return {
             "detected": result.get("detected", False),

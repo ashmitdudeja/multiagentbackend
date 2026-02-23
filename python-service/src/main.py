@@ -93,7 +93,7 @@ async def analyze_text(request: AnalysisRequest):
         
         # Convert Pydantic models to dicts for workflow
         custom_rules_dict = [
-            rule.dict() for rule in (request.custom_rules or [])
+            rule.model_dump() for rule in (request.custom_rules or [])
         ]
         
         # Run the multi-agent workflow

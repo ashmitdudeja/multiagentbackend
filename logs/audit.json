@@ -250,5 +250,148 @@
       "default_phone"
     ],
     "processingTime": 694
+  },
+  {
+    "timestamp": "2026-02-23T16:19:40.140Z",
+    "id": "1771863580140-ee8946dd3",
+    "type": "text_analysis",
+    "textLength": 109,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 0.95,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 10860
+  },
+  {
+    "timestamp": "2026-02-23T17:15:48.624Z",
+    "id": "1771866948624-66oc00iw8",
+    "type": "text_analysis",
+    "textLength": 58,
+    "result": "COMPLIANT",
+    "violations": [],
+    "confidence": 1,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 7104
+  },
+  {
+    "timestamp": "2026-02-23T17:17:45.036Z",
+    "id": "1771867065036-j4vrra53w",
+    "type": "text_analysis",
+    "textLength": 85,
+    "result": "NON_COMPLIANT",
+    "violations": [
+      "Email detected",
+      "Phone number detected"
+    ],
+    "confidence": 1,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 9584
+  },
+  {
+    "timestamp": "2026-02-23T17:23:10.705Z",
+    "id": "1771867390705-qkug5e7pa",
+    "type": "text_analysis",
+    "textLength": 35,
+    "result": "NON_COMPLIANT",
+    "violations": [
+      "A phone number was detected."
+    ],
+    "confidence": 1,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 9493
+  },
+  {
+    "timestamp": "2026-02-23T17:25:03.319Z",
+    "id": "1771867503319-jb159qcus",
+    "type": "text_analysis",
+    "textLength": 59,
+    "result": "NON_COMPLIANT",
+    "violations": [
+      "Email detected"
+    ],
+    "confidence": 1,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 7472
+  },
+  {
+    "timestamp": "2026-02-23T17:27:31.074Z",
+    "id": "1771867651075-g36po1vb1",
+    "type": "text_analysis",
+    "textLength": 68,
+    "result": "NON_COMPLIANT",
+    "violations": [
+      "Email detected"
+    ],
+    "confidence": 1,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 9111
+  },
+  {
+    "timestamp": "2026-02-23T17:30:51.403Z",
+    "id": "1771867851403-xz492p0bb",
+    "type": "text_analysis",
+    "textLength": 74,
+    "result": "NON_COMPLIANT",
+    "violations": [
+      "Email detected",
+      "Phone number detected"
+    ],
+    "confidence": 1,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 9568
+  },
+  {
+    "timestamp": "2026-02-23T17:47:02.140Z",
+    "id": "1771868822140-szo1znl1l",
+    "type": "text_analysis",
+    "textLength": 74,
+    "result": "NON_COMPLIANT",
+    "violations": [
+      "Email detected",
+      "Phone number detected"
+    ],
+    "confidence": 1,
+    "customRulesCount": 0,
+    "useDefaultRules": true,
+    "rulesApplied": [
+      "default_email",
+      "default_phone"
+    ],
+    "processingTime": 42596
   }
 ]
